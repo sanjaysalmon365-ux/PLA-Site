@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pretty Little Angels — PLA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+ <header class="site-header">
+  <div class="wrapper nav">
+    <!-- mobile menu button -->
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- logo -->
+    <a href="index.html" class="nav-logo">PLA</a>
+
+    <!-- right side icons -->
+    <div class="nav-actions">
+      <!-- SEARCH ICON -->
+      <button class="nav-icon" id="search-toggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="6" stroke-width="1.6" fill="none" />
+          <line x1="15" y1="15" x2="20" y2="20" stroke-width="1.6" />
+        </svg>
+      </button>
+
+      <!-- CART ICON (scrolls to checkout form on shop page) -->
+      <a
+        href="shop.html#checkout-form"
+        class="nav-icon cart-icon"
+        aria-label="Cart"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M4 5h2l2 11h9l2-8H8"
+            stroke-width="1.6"
+            fill="none"
+          />
+          <circle cx="10" cy="19" r="1.4" />
+          <circle cx="17" cy="19" r="1.4" />
+        </svg>
+      </a>
+    </div>
+
+    <!-- main nav links -->
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="customer-care.html">Customer care</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+
+  <!-- search overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-inner">
+      <input type="text" placeholder="Search PLA" aria-label="Search PLA" />
+      <button class="search-close" aria-label="Close search">&times;</button>
+    </div>
+  </div>
+</header>
+
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <!-- soft halo background -->
+      <div class="halo-bg" aria-hidden="true"></div>
+
+      <div class="wrapper hero-grid">
+        <div>
+          <div class="hero-kicker">Pretty Little Angels</div>
+          <h1 class="hero-title">Soft structure.<br />Intentional beauty.</h1>
+          <p class="hero-subtitle">
+            PLA is a study in soft minimalism — stretch pieces shaped close to the body, designed with intimacy and discipline.
+          </p>
+          <div class="btn-row">
+            <a href="collection.html" class="btn">Explore PLA</a>
+            <a href="about.html" class="btn btn-secondary">About the designer</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="halo-mark">
+              <span class="halo-icon"></span>
+              <span>Halo Studio</span>
+            </div>
+            <p>
+              Clean silhouettes, sculpted stretch, and a quiet sense of power.
+              Every seam is intentional. Every piece sits close, soft, and controlled.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND ESSENCE -->
+    <section id="essence">
+      <div class="wrapper brand-essence">
+        <div>
+          <div class="section-label">Brand Essence</div>
+          <h2 class="section-title">Minimalism with feeling.</h2>
+          <p class="section-text">
+            PLA explores soft structure: lines that feel feminine, edges that stay refined, and movement that stays close and warm.
+            Luxury without the noise — just softness, structure, and intention.
+          </p>
+        </div>
+        <div>
+          <ul class="list-soft">
+            <li>Clean silhouettes that feel effortless</li>
+            <li>Sculpted stretch fits that flatter without chaos</li>
+            <li>Quiet seam details and controlled lines</li>
+            <li>Soft palettes — pinks, deep reds, calm neutrals</li>
+            <li>A halo symbol running through the brand story</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTION PREVIEW -->
+    <section id="collection-preview">
+      <div class="wrapper">
+        <div class="section-label">The Line</div>
+        <h2 class="section-title">The first drop.</h2>
+        <p class="section-text">
+          A focused stretch collection built around sculpted curves, clean seams, and intimate fit. Feminine, minimal, and intentional.
+        </p>
+
+        <div class="collection-grid">
+          <article class="card">
+            <div class="card-tag">Top</div>
+            <div class="card-title">Halo Seam Bodysuit</div>
+            <p class="card-text">
+              A sculpted stretch bodysuit with paneled seams that frame the waist and hips. Built to feel like second skin, but with structure.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Top</div>
+            <div class="card-title">Lace-Front Corset Top</div>
+            <p class="card-text">
+              Cropped corset-inspired top with vertical paneling and a lace-up waist detail. Clean lines that pull the eye inward.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag">Base</div>
+            <div class="card-title">Contour Brief</div>
+            <p class="card-text">
+              High-cut brief with curved seam lines tracing the hips and front panel. Minimal coverage, quiet structure.
+            </p>
+          </article>
+        </div>
+
+        <div style="margin-top: 1.8rem;">
+          <a href="collection.html" class="btn btn-secondary">View full collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGNER SECTION -->
+    <section id="designer">
+      <div class="wrapper">
+        <div class="section-label">Designer</div>
+        <h2 class="section-title">Designed by Sanjay Salmon.</h2>
+
+        <div class="designer-grid">
+          <div class="designer-placeholder">
+            Designer portrait<br />placeholder
+          </div>
+          <div>
+            <p class="section-text" style="margin-bottom: 1rem;">
+              My work is rooted in quiet expression — clothing that feels personal, sculpted, and clean. I focus on fit, form, and the emotional impact of minimalism.
+            </p>
+            <p class="section-text">
+              PLA is my way of creating beauty without chaos: soft curves, refined lines, and a sense of calm you can wear. Every piece is shaped with intention.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER / CONTACT -->
+    <section id="contact">
+      <div class="wrapper">
+        <div class="section-label">Stay close</div>
+        <h2 class="section-title">Join the studio.</h2>
+
+        <div class="newsletter">
+          <p>
+            Be the first to see new pieces, behind-the-studio moments, and exclusive drops from Pretty Little Angels.
+          </p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Email address" />
+            <button class="btn" type="submit">Join list</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrapper footer-inner">
+      <div>© PLA — Pretty Little Angels.</div>
+      <div class="footer-links">
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="mailto:hello@prettylittleangels.com">Email</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </footer>
+   <script src="paypal-invoice.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
